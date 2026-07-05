@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.HeyClaude" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/claude_cream</item>
+        <item name="android:statusBarColor">@color/claude_cream</item>
+        <item name="android:navigationBarColor">@color/claude_cream</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:colorAccent">@color/claude_coral</item>
+    </style>
+</resources>

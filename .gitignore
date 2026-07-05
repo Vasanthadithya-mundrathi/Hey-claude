@@ -1,0 +1,38 @@
+# Gradle and Android build output
+.gradle/
+.kotlin/
+build/
+*/build/
+app/build/
+.externalNativeBuild/
+.cxx/
+captures/
+
+# Local machine and IDE state
+.idea/
+*.iml
+.DS_Store
+
+# Android local configuration
+local.properties
+
+# Signing, secrets, and generated credentials
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+*.env
+.env
+.env.*
+secrets.properties
+google-services.json
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Keep the checked-in demo video.
+!media/demo-hey-claude.mp4
